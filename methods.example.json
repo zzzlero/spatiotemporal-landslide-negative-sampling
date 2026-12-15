@@ -1,0 +1,22 @@
+{
+  "G0": {
+    "method_name": "Random baseline",
+    "bundle": "inputs/G0/processed_data_structured.pkl",
+    "model_root": "inputs/G0/trained_models"
+  },
+  "G3": {
+    "method_name": "Proposed method",
+    "bundle": "inputs/G3/processed_data_structured.pkl",
+    "model_root": "inputs/G3/trained_models"
+  },
+  "LWP_ST_ADAPT": {
+    "method_name": "LWP-ST-adapt",
+    "bundle": "inputs/LWP_ST_ADAPT/processed_data_structured.pkl",
+    "model_root": "inputs/LWP_ST_ADAPT/trained_models"
+  },
+  "HCS_ADAPT": {
+    "method_name": "HCS-control-adapt",
+    "bundle": "inputs/HCS_ADAPT/processed_data_structured.pkl",
+    "model_root": "inputs/HCS_ADAPT/trained_models"
+  }
+}
